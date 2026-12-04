@@ -21,7 +21,7 @@ Outside of my studies, I work on personal projects to explore different technolo
 
 ## Personal projects
 
-### EnergyDex
+### [EnergyDex](https://github.com/AdriPopulo/EnergyDex-Showcase)
 
 A personal project focused on energy drink collecting and social interaction.
 
