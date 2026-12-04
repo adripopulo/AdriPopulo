@@ -1,40 +1,37 @@
+# Adrián Pópulo Quiroga
 
-# Hi, I'm Adrián Pópulo 👋
+Systems Administration student based in Spain
 
 ## About me
 
-I'm a Systems Administration (ASIR) student interested in software development, databases, Big Data and artificial intelligence.
+I'm currently completing my studies in Network Systems Administration (ASIR), with a particular interest in databases, Big Data and software development.
 
-I enjoy building personal projects, learning new technologies and turning ideas into real applications.
+Outside of my studies, I work on personal projects to explore different technologies and develop my technical skills.
 
-## Technologies & Tools
+## Technologies
 
-- Linux & Windows Server
-- SQL & SQLite
-- Python & Bash
-- JavaScript, HTML & CSS
-- Node.js
-- Git & GitHub
-- Docker & VirtualBox
+| Area | Technologies |
+| --- | --- |
+| Operating systems | Linux, Windows Server |
+| Databases | SQL, SQLite |
+| Programming | Python, Bash, JavaScript |
+| Web development | HTML, CSS, Node.js |
+| Infrastructure | Docker, VirtualBox |
+| Version control | Git, GitHub |
 
-## Featured project
+## Personal projects
 
-### ⚡ EnergyDex
+### EnergyDex
 
-A social platform for energy drink enthusiasts and collectors.
+A personal project focused on energy drink collecting and social interaction.
 
-Currently in active development, featuring:
+The platform combines a digital catalogue, social profiles, real-time messaging, events, short videos and private caffeine tracking.
 
-- Digital drink collection
-- Community and social profiles
-- Real-time messaging
-- Events and short videos
-- Private caffeine tracking
+Currently developing the application and its underlying infrastructure, with image recognition planned for a later stage.
 
-AI-powered recognition is planned for a future development phase.
+**Status:** In development  
+**Source code:** Private
 
-**Status:** In development · Private source code
-
-## Connect with me
+## Contact
 
 [LinkedIn](www.linkedin.com/in/adrian-populo-quiroga-824876206)
